@@ -22,7 +22,7 @@ Demographic and content-based movie recommendation engine built on the TMDB 5000
 Hostel Maintenance System — a full-stack web application for managing hostel maintenance complaints and resolutions with role-based access (Admin/Warden and Student/Resident), Firebase Authentication, and complaint lifecycle tracking.
 - **Tech Stack:** Python, Flask, MySQL, Firebase Authentication, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
 
-### 5. [2024UCM2379-multi-tape-tm](https://github.com/DevMohanbagri/2024UCM2379-multi-tape-tm)
+### 5. [Multitape-Turing-Machine-Simulator](https://github.com/DevMohanbagri/Multitape-turing-machine-simulator)
 Interactive, browser-based Multi-Tape Turing Machine simulator that visualizes tape movement, state transitions, and execution history in real time with no backend required.
 - **Tech Stack:** JavaScript, HTML5, CSS3, SVG, GitHub Pages
 
