@@ -26,7 +26,7 @@ Hostel Maintenance System — a full-stack web application for managing hostel m
 Interactive, browser-based Multi-Tape Turing Machine simulator that visualizes tape movement, state transitions, and execution history in real time with no backend required.
 - **Tech Stack:** JavaScript, HTML5, CSS3, SVG, GitHub Pages
 
-### 6. [Project-122-Alphabet-Recognition](https://github.com/DevMohanbagri/Project-122-Alphabet-Recognition)
+### 6. [Alphabet-Recognition](https://github.com/DevMohanbagri/Alphabet-Recognition)
 Alphabet image recognition (A–Z) using multinomial logistic regression and confusion matrix evaluation.
 - **Tech Stack:** Python, Jupyter Notebook, Google Colab, Scikit-learn (Logistic Regression), OpenCV, NumPy, Pandas, Seaborn, Matplotlib, Plotly Express
 
