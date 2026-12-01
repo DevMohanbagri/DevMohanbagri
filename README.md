@@ -6,28 +6,28 @@
 
 ## Featured Projects
 
-### 1. [subconscious-search](https://github.com/DevMohanbagri/subconscious-search)
+### 1. [Karaoke-tui](https://github.com/DevMohanbagri/karaoke-tui)
+Complete, installable open-source CLI tool with real-time audio/DSP, FFmpeg pipeline, and custom scoring.
+
+### 2. [subconscious-search](https://github.com/DevMohanbagri/subconscious-search)
 Bicameral: a gated conscious/subconscious black-box optimizer combining a full-covariance Active-CMA-ES conscious core with a Matérn surrogate-selected subconscious candidate stream, credit-assignment gate, budget-counted L-BFGS-B local drainage, IPOP-restarts, and a terminal hopping phase for multimodal optimization, complete with CEC, BBOB, and ML benchmark harnesses.
 - **Tech Stack:** Python, NumPy, SciPy, CMA-ES (`cma`), L-BFGS-B, Matérn Surrogate Modeling, Shell
 
-### 2. [NASA-Exoplanet-Habitability-Analysis](https://github.com/DevMohanbagri/NASA-Exoplanet-Habitability-Analysis)
+### 3. [NASA-Exoplanet-Habitability-Analysis](https://github.com/DevMohanbagri/NASA-Exoplanet-Habitability-Analysis)
 Data science analysis of NASA exoplanet data to identify potentially habitable planets using surface gravity, K-Means clustering, Goldilocks zone, and orbital speed analysis.
 - **Tech Stack:** Python, Jupyter Notebook, Google Colab, Scikit-learn (K-Means Clustering), Plotly Express, CSV
 
-### 3. [TMDB-Movie-Recommendation-System](https://github.com/DevMohanbagri/TMDB-Movie-Recommendation-System)
+### 4. [TMDB-Movie-Recommendation-System](https://github.com/DevMohanbagri/TMDB-Movie-Recommendation-System)
 Demographic and content-based movie recommendation engine built on the TMDB 5000 dataset using IMDB weighted ratings, `CountVectorizer`, and cosine similarity.
 - **Tech Stack:** Python, Jupyter Notebook, Google Colab, Scikit-learn (`CountVectorizer`, Cosine Similarity), Pandas, NumPy, Kaggle API
 
-### 4. [Homelike](https://github.com/DevMohanbagri/Homelike)
+### 5. [Homelike](https://github.com/DevMohanbagri/Homelike)
 Hostel Maintenance System — a full-stack web application for managing hostel maintenance complaints and resolutions with role-based access (Admin/Warden and Student/Resident), Firebase Authentication, and complaint lifecycle tracking.
 - **Tech Stack:** Python, Flask, MySQL, Firebase Authentication, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
 
-### 5. [Multitape-Turing-Machine-Simulator](https://github.com/DevMohanbagri/Multitape-turing-machine-simulator)
+### 6. [Multitape-Turing-Machine-Simulator](https://github.com/DevMohanbagri/Multitape-turing-machine-simulator)
 Interactive, browser-based Multi-Tape Turing Machine simulator that visualizes tape movement, state transitions, and execution history in real time with no backend required.
 - **Tech Stack:** JavaScript, HTML5, CSS3, SVG, GitHub Pages
-
-## 5. [Karaoke-tui](https://github.com/DevMohanbagri/karaoke-tui)
-Complete, installable open-source CLI tool with real-time audio/DSP, FFmpeg pipeline, and custom scoring.
 
 
 ---
